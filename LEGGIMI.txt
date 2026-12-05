@@ -1,0 +1,7 @@
+GRUPPO PRESEPISTI SAN NICOLA — SITO ISTITUZIONALE
+Aprire index.html con Chrome, Edge o Firefox dopo aver estratto l'intera cartella ZIP.
+Non occorrono installazioni o connessione per visualizzare il sito. Il link Facebook richiede Internet.
+Per pubblicarlo, caricare tutti i file e la cartella assets su un hosting statico.
+Il video originale parte senza audio per rispettare i limiti dei browser: premere Attiva audio.
+Per aggiornare eventi e mostre: modificare gli array events ed exhibitions all'inizio di site.js, seguendo l'esempio nel commento. Le date non sono state inventate. I testi istituzionali sono proposte da approvare.
+Il sito non raccoglie dati personali e non include sistemi di tracciamento.
